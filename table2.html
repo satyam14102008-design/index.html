@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>S.No & Weekdays Table</title>
+
+</head>
+<body>
+    <p>This table lists Weekdays with serial numbers. </p>
+    <table border="1">
+    <caption>Tab 1:Weekdays</caption>
+    <colgroup>
+    <col><!--S.No coloumn-->
+     <col><!--Weekday coloumn-->
+</colgroup>
+
+<thead>
+    <tr>
+        <!-- scope="col" says this TH labels its coloumn-->
+        <th scope="col">S.No</th>
+        <th scope="col">Weekday</th>
+    </tr>
+    </thead>
+    <tbody>
+        <tr><th scope="row">1</th><td>Monday</td></tr>
+        <tr><th scope="row">2</th><td>Tuesday</td></tr>
+        <tr><th scope="row">3</th><td>Wednesday</td></tr>
+        <tr><th scope="row">4</th><td>Thursday</td></tr>
+        <tr><th scope="row">5</th><td>Friday</td></tr>
+        <tr><th scope="row">6</th><td rowspan="2">Weekend</td></tr>
+        <tr><th scope="row">7</th></tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <!--colspan merges the two cells for a centered summary-->
+            <td colspan="2">Total days listed:7</td>
+        </tr>
+    </tfoot>
+</thead>
+</body>
+</html>
