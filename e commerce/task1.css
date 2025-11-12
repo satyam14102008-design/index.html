@@ -1,0 +1,92 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial,sans-serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  container-type: var(200px);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  background-color: #4d79b6;
+  font-size: 3em;
+  color: #022528;
+}
+
+header p {
+  background-color: #4d79b6;
+  font-size: 2em;
+  color: #022528;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25%;
+  max-width: 2000px;
+  margin: auto;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  text-align: left;
+}
+
+.profile img {
+    scrollbar-color: var(#2f4642);
+    width: 120px;
+    height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  margin-top: -150px;
+}
+
+
+.bio h2 {
+
+  margin-bottom: 10px;
+  color: #34495e
+  
+}
+
+.social h2 {
+    gap: 10px;
+  color: #34495e;
+}
+
+.social a {
+  text-decoration: #022528;
+  color: #2980b9;
+  font-weight: bold;
+}
+
+.social a:hover {
+  color: #1abc9c;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .profile img {
+    width: 200px;
+
+  }
+}

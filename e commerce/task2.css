@@ -1,0 +1,55 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+
+}
+header {
+     background-color: chartreuse;
+     color:white;
+     padding: 15rem;
+     display: flex;
+     align-items: center;
+     padding: 15px 20px;
+     justify-content: space-between;
+
+}
+.card{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 25px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(rgb(28, 27, 27), green, blue, alpha);
+    transition: transform 0.3s ease;
+    
+}
+
+.card:hover{
+    transform: translateY(15px);
+}
+
+.card img{
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.gallery{
+    background-color: antiquewhite;
+    color:black;
+    padding: 50px;
+    text-align: center;
+}
+.gallery{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 20px;
+}
+nav a{
+    color:black;
+    margin: 0px 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
