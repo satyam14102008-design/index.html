@@ -1,0 +1,19 @@
+h1 {
+    background-color: rgb(249, 4, 4);
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    background-color: rgb(218, 42, 42);
+    text-align: center;
+}
+h3 {
+    background-color: rgb(239, 204, 204);
+}
+body {
+    background-image: url("constitution.img3.jpeg");
+  background-size: cover;
+  background-repeat: 5;
+  background-position: center;
+  color: rgb(13, 13, 13);
+}

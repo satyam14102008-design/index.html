@@ -48,12 +48,12 @@ header p {
 
 .profile img {
     scrollbar-color: var(#2f4642);
-    width: 120px;
-    height: 120px;
+    width: 150px;
+    height: 130px;
   border-radius: 50%;
   object-fit: cover;
   position: absolute;
-  margin-top: -150px;
+  margin-top: -160px;
 }
 
 
@@ -89,4 +89,11 @@ header p {
     width: 200px;
 
   }
+}
+body {
+    background-image: url("webdev4.jpg");
+  background-size: cover;
+  background-repeat: 5;
+  background-position: center;
+  color: rgb(13, 13, 13);
 }

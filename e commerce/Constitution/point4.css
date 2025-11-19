@@ -1,0 +1,16 @@
+h1 {
+    background-color: rgb(151, 21, 75);
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    background-color: rgb(129, 40, 71);
+    text-align: center;
+}
+body {
+ background-image: url("constitution4.jpg");
+  background-size: cover;
+  background-repeat: 5;
+  background-position: center;
+  color: rgb(255, 250, 250);
+}
